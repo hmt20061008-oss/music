@@ -1,0 +1,1 @@
+document.querySelector('.zz').textContent+=' / 外链OK';
